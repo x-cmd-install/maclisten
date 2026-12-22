@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 388,
       "digest": "sha256:14e421c35fd5b941d524ead80e3b86683e36c32a9a785f135a68be784bfa3be6",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-06-27T10:21:55Z",
       "updated_at": "2026-06-27T10:21:55Z",
       "browser_download_url": "https://github.com/ljh-sh/maclisten/releases/download/v0.4.0/BUILD_INFO.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10307,
       "digest": "sha256:d3fcc39d1bc454bfe5410d5965b62669e9b2ce5979b43c514d366ae701a7a71c",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-06-27T10:21:55Z",
       "updated_at": "2026-06-27T10:21:55Z",
       "browser_download_url": "https://github.com/ljh-sh/maclisten/releases/download/v0.4.0/BUILD_INFO.txt.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 54644,
       "digest": "sha256:e4615ce291e16849c987bef2136cde231ebb67cf9c1fe654986be8fe46edfcb7",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-06-27T10:21:55Z",
       "updated_at": "2026-06-27T10:21:55Z",
       "browser_download_url": "https://github.com/ljh-sh/maclisten/releases/download/v0.4.0/maclisten-darwin-arm64.tar.xz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10323,
       "digest": "sha256:f70b5cd24e939eb8ae6a14019162ea534032a9e57199474e8cd681689ebe4186",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-06-27T10:21:55Z",
       "updated_at": "2026-06-27T10:21:55Z",
       "browser_download_url": "https://github.com/ljh-sh/maclisten/releases/download/v0.4.0/maclisten-darwin-arm64.tar.xz.sigstore.json"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 111224,
       "digest": "sha256:530b6b925b9a357b8b7e72509b76e9a6aeadfbd124e9280dd924e3c8522f858f",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-06-27T10:21:55Z",
       "updated_at": "2026-06-27T10:21:55Z",
       "browser_download_url": "https://github.com/ljh-sh/maclisten/releases/download/v0.4.0/maclisten-darwin-universal.tar.xz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 10131,
       "digest": "sha256:cff65f2e314ae434d67813686b93dd45a3e8e5e3f9154ee5f659cf7b0ea101ba",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-06-27T10:21:55Z",
       "updated_at": "2026-06-27T10:21:55Z",
       "browser_download_url": "https://github.com/ljh-sh/maclisten/releases/download/v0.4.0/maclisten-darwin-universal.tar.xz.sigstore.json"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 65096,
       "digest": "sha256:ee915d421c0884a7469c350ad7604ecb2d48007e888ba4fe836e41eb3710d58b",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-06-27T10:21:55Z",
       "updated_at": "2026-06-27T10:21:55Z",
       "browser_download_url": "https://github.com/ljh-sh/maclisten/releases/download/v0.4.0/maclisten-darwin-x64.tar.xz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10231,
       "digest": "sha256:bfc354c0e0bbecdf4609a1ed551536a1234c1b8a9920e68f02800360b5a6de21",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-06-27T10:21:55Z",
       "updated_at": "2026-06-27T10:21:55Z",
       "browser_download_url": "https://github.com/ljh-sh/maclisten/releases/download/v0.4.0/maclisten-darwin-x64.tar.xz.sigstore.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 22443,
       "digest": "sha256:edacd18d046bf6c52ea21ad09a136152438cce0a8a8fe58ba583fe261ea7610f",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-06-27T10:21:55Z",
       "updated_at": "2026-06-27T10:21:55Z",
       "browser_download_url": "https://github.com/ljh-sh/maclisten/releases/download/v0.4.0/multiple.intoto.jsonl"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 371,
       "digest": "sha256:fe1f48561c69622f124d231f64c10d85fb503a1da1807860aecdf640b6631bf6",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-06-27T10:21:55Z",
       "updated_at": "2026-06-27T10:21:55Z",
       "browser_download_url": "https://github.com/ljh-sh/maclisten/releases/download/v0.4.0/SHA256SUMS"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 10227,
       "digest": "sha256:6008d88ee4ed9495f514b4d2127b1e914dfb577df750094b4a29b319e50f79a4",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-06-27T10:21:55Z",
       "updated_at": "2026-06-27T10:21:55Z",
       "browser_download_url": "https://github.com/ljh-sh/maclisten/releases/download/v0.4.0/SHA256SUMS.sigstore.json"
